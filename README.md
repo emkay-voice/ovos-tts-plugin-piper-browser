@@ -30,7 +30,7 @@ A host provides, as a global the worker's Python can reach (`js`):
 ```js
 globalThis.emkayPiper = {
   ready: async (voice) => true | false,   // false: starts the download
-  synth: async (text, voice, speaker) => Uint8Array,   // a WAV
+  synth: async (text, voice, speaker, speed) => Uint8Array,   // a WAV; speed 1 is normal
 };
 ```
 
@@ -57,6 +57,14 @@ The first time, the voice downloads (tens of MB) and the plugin fails that
 sentence so `fallback_module` says it. With `"wait_for_download": true` it
 waits for the voice instead; for when there is no network to fall back on
 (Emkay's "local only" mode sets it).
+
+**Slower or faster.** `"speed"` (default 1.0) sets the voice's speed – 0.8 is a
+little slower. A sentence can ask for it too, with SSML:
+`<speak><prosody rate="slow">Once upon a time</prosody></speak>` (`x-slow`,
+`slow`, `medium`, `fast`, `x-fast` or a percentage, like `80%`) – Emkay
+Blocks' *say … slowly* does that. The plugin keeps `speak` and `prosody`
+(`ssml_tags`), says the sentence without the markup and passes the speed on;
+OpenVoiceOS takes the tags away for a voice that doesn't read them.
 
 In the [control panel](https://github.com/OpenVoiceOS/ovos-control-panel) the plugin has a page under Voice: the voice, the speaker and
 `wait_for_download`, saved in the section above, and whether it is the voice
