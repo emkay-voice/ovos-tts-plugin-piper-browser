@@ -27,6 +27,7 @@ dependencies = [
 Homepage = "https://github.com/emkay-voice/ovos-tts-plugin-piper-browser"
 Issues = "https://github.com/emkay-voice/ovos-tts-plugin-piper-browser/issues"
 Emkay = "https://github.com/emkay-voice/emkay"
+Icon = "https://raw.githubusercontent.com/emkay-voice/ovos-tts-plugin-piper-browser/main/icon.png"
 
 [project.entry-points."opm.tts"]
 ovos-tts-plugin-piper-browser = "ovos_tts_plugin_piper_browser:PiperBrowserTTS"
