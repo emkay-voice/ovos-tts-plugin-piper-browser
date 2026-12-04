@@ -64,5 +64,6 @@ in use, with a sentence to hear it (`controlpanel.json`).
 
 ## License
 
-Apache-2.0. espeak-ng, inside piper-wasm, is GPL-3.0; each Piper voice has the
-licence in its model card.
+Apache-2.0. Made by [emkay-voice](https://github.com/emkay-voice), maintained by Andreas Lorensen.
+
+espeak-ng, inside piper-wasm, is GPL-3.0; each Piper voice has the licence in its model card.
