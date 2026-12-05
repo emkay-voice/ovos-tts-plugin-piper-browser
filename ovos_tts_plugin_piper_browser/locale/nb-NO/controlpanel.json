@@ -1,0 +1,10 @@
+{
+ "piperbrowser.title": "Piper-stemme i nettleseren",
+ "piperbrowser.intro": "En Piper-stemme laget på enheten, i nettleseren. Den lastes ned én gang; deretter forlater ingenting enheten når den snakker.",
+ "piperbrowser.voice": "Stemme",
+ "piperbrowser.voice.hint": "Et navn fra piper-voices, f.eks. no_NO-talesyntese-medium. Tomt: stemmen for enhetens språk.",
+ "piperbrowser.speaker": "Taler",
+ "piperbrowser.speaker.hint": "For en stemme med mer enn én taler; 0 er den første.",
+ "piperbrowser.wait.hint": "Av: til stemmen er lastet ned, snakker reservestemmen. På: den venter, for en enhet uten nettverk å falle tilbake på.",
+ "piperbrowser.wait": "Vent på nedlastingen"
+}
