@@ -49,7 +49,8 @@ OVOS where Python can wait for JavaScript.
 
 `voice` is a piper-voices name. Without one, the plugin takes the voice for
 OVOS' language: English (US and GB), Danish, German, Spanish, French, Italian,
-Dutch, Portuguese (Portugal and Brazil), Catalan and Basque. English is
+Dutch, Portuguese (Portugal and Brazil), Catalan, Basque, Swedish and Norwegian
+Bokmål. English is
 `en_GB-alan-low`, Alan - the voice OpenVoiceOS speaks with by default, and
 Mycroft's before it.
 
