@@ -1,0 +1,10 @@
+{
+ "piperbrowser.title": "Piper-röst i webbläsaren",
+ "piperbrowser.intro": "En Piper-röst som skapas på enheten, i webbläsaren. Den laddas ner en gång; sedan lämnar inget enheten när den talar.",
+ "piperbrowser.voice": "Röst",
+ "piperbrowser.voice.hint": "Ett namn från piper-voices, t.ex. sv_SE-nst-medium. Tomt: rösten för enhetens språk.",
+ "piperbrowser.speaker": "Talare",
+ "piperbrowser.speaker.hint": "För en röst med mer än en talare; 0 är den första.",
+ "piperbrowser.wait.hint": "Av: tills rösten har laddats ner talar reservrösten. På: den väntar, för en enhet utan nätverk att falla tillbaka på.",
+ "piperbrowser.wait": "Vänta på nedladdningen"
+}
