@@ -54,6 +54,12 @@ Bokmål. English is
 `en_GB-alan-low`, Alan - the voice OpenVoiceOS speaks with by default, and
 Mycroft's before it.
 
+The chosen `voice` (and its `speaker`) speaks **its own language only**. A
+sentence in another language - a `speak` message with another `lang`, such as
+the English word in the language teacher's "Hvad betyder *dog*?" - gets that
+language's voice from the list above, so the Danish voice doesn't read
+English words.
+
 The first time, the voice downloads (tens of MB) and the plugin fails that
 sentence so `fallback_module` says it. With `"wait_for_download": true` it
 waits for the voice instead; for when there is no network to fall back on
