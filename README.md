@@ -1,4 +1,4 @@
-# <img src='icon.png' card_color='#000000' width='50' height='50' style='vertical-align:bottom'/> ovos-tts-plugin-piper-browser
+# <img src='https://raw.githubusercontent.com/emkay-voice/ovos-tts-plugin-piper-browser/main/icon.png' card_color='#000000' width='50' height='50' style='vertical-align:bottom'/> ovos-tts-plugin-piper-browser
 
 An [OpenVoiceOS](https://openvoiceos.org) text-to-speech plugin that makes
 **Piper** voices on the device itself, in the browser, as WebAssembly. After
