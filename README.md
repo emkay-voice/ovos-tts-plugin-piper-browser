@@ -85,4 +85,28 @@ Ask, share an idea or show what you made in [Plugins & Voices](https://github.co
 
 Apache-2.0. Made by [emkay-voice](https://github.com/emkay-voice), maintained by Andreas Lorensen.
 
-espeak-ng, inside piper-wasm, is GPL-3.0; each Piper voice has the licence in its model card.
+espeak-ng, inside piper-wasm, is GPL-3.0.
+
+### The voices
+
+The voices aren't part of this package. They are downloaded from [piper-voices](https://huggingface.co/rhasspy/piper-voices), and each
+has a licence of its own, in its model card. These are the ones used when you haven't chosen another:
+
+| Language | Voice | Licence |
+|---|---|---|
+| English | [Alan](https://huggingface.co/rhasspy/piper-voices/blob/main/en/en_GB/alan/low/MODEL_CARD) (Alan Pope, the voice of Mycroft) | **© 2022 Mycroft AI, all rights reserved. Not licensed for commercial use** |
+| Danish | [talesyntese](https://huggingface.co/rhasspy/piper-voices/blob/main/da/da_DK/talesyntese/medium/MODEL_CARD) | CC0 |
+| German | [Thorsten](https://huggingface.co/rhasspy/piper-voices/blob/main/de/de_DE/thorsten/medium/MODEL_CARD) | CC0 |
+| Spanish | [davefx](https://huggingface.co/rhasspy/piper-voices/blob/main/es/es_ES/davefx/medium/MODEL_CARD) | CC0 |
+| French | [siwis](https://huggingface.co/rhasspy/piper-voices/blob/main/fr/fr_FR/siwis/medium/MODEL_CARD) ([SIWIS dataset](https://datashare.is.ed.ac.uk/handle/10283/2353)) | CC BY 4.0 |
+| Italian | [paola](https://huggingface.co/rhasspy/piper-voices/blob/main/it/it_IT/paola/medium/MODEL_CARD) | CC0 |
+| Dutch | [pim](https://huggingface.co/rhasspy/piper-voices/blob/main/nl/nl_NL/pim/medium/MODEL_CARD) | CC0 |
+| Portuguese (Portugal) | [tugão](https://huggingface.co/rhasspy/piper-voices/blob/main/pt/pt_PT/tug%C3%A3o/medium/MODEL_CARD) | CC0 |
+| Portuguese (Brazil) | [faber](https://huggingface.co/rhasspy/piper-voices/blob/main/pt/pt_BR/faber/medium/MODEL_CARD) | CC0 |
+| Catalan | [upc_ona](https://huggingface.co/rhasspy/piper-voices/blob/main/ca/ca_ES/upc_ona/medium/MODEL_CARD) ([FestCat, UPC](https://collectivat.cat/asr#upc-festcat-tts-corpora)) | CC BY-SA 3.0 ES |
+| Basque | [antton](https://huggingface.co/rhasspy/piper-voices/blob/main/eu/eu_ES/antton/medium/MODEL_CARD) ([Itzune](https://huggingface.co/datasets/itzune/antton-dataset)) | CC BY 4.0 |
+| Swedish | [nst](https://huggingface.co/rhasspy/piper-voices/blob/main/sv/sv_SE/nst/medium/MODEL_CARD) | CC0 |
+| Norwegian | [talesyntese](https://huggingface.co/rhasspy/piper-voices/blob/main/no/no_NO/talesyntese/medium/MODEL_CARD) | CC0 |
+
+**Alan is not for commercial use.** He is the default because he is OpenVoiceOS' voice, and was Mycroft's before that. If you build
+something you sell, choose another English voice, such as `en_GB-cori-medium` (CC BY 4.0) or `en_US-ljspeech-medium` (public domain).
