@@ -39,14 +39,6 @@ OVOS where Python can wait for JavaScript.
 
 ## Config
 
-```json
-"tts": {
-  "module": "ovos-tts-plugin-piper-browser",
-  "fallback_module": "ovos-tts-plugin-server",
-  "ovos-tts-plugin-piper-browser": {"voice": "da_DK-talesyntese-medium"}
-}
-```
-
 `voice` is a piper-voices name. Without one, the plugin takes the voice for
 OVOS' language: English (US and GB), Danish, German, Spanish, French, Italian,
 Dutch, Portuguese (Portugal and Brazil), Catalan, Basque, Swedish and Norwegian
@@ -76,6 +68,35 @@ OpenVoiceOS takes the tags away for a voice that doesn't read them.
 In the [control panel](https://github.com/OpenVoiceOS/ovos-control-panel) the plugin has a page under Voice: the voice, the speaker and
 `wait_for_download`, saved in the section above, and whether it is the voice
 in use, with a sentence to hear it (`controlpanel.json`).
+
+## Without the control panel
+
+The settings are in `~/.config/mycroft/mycroft.conf`, under `tts` → `ovos-tts-plugin-piper-browser`:
+
+| Setting | Default | What it does |
+|---|---|---|
+| `voice` | not set | A piper-voices name. Not set: the one for OVOS' language, above |
+| `speaker` | `0` | Which speaker, for a voice with more than one |
+| `speed` | `1.0` | The voice's speed; `0.8` is a little slower |
+| `wait_for_download` | `false` | Wait for the voice the first time, instead of letting `fallback_module` say it |
+
+For example, a Danish voice that speaks a little slower:
+
+```json
+{
+  "tts": {
+    "module": "ovos-tts-plugin-piper-browser",
+    "fallback_module": "ovos-tts-plugin-server",
+    "ovos-tts-plugin-piper-browser": {
+      "voice": "da_DK-talesyntese-medium",
+      "speed": 0.9
+    }
+  }
+}
+```
+
+`module` is what makes OpenVoiceOS use the plugin. If `mycroft.conf` already has a `tts` part,
+change it there. Restart OpenVoiceOS afterwards.
 
 ## Questions and ideas
 
