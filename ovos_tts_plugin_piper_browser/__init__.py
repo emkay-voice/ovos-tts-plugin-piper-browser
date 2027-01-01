@@ -23,13 +23,12 @@ PLUGIN = "ovos-tts-plugin-piper-browser"
 
 #: one voice per language Emkay has intents for (medium quality, ~63 MB
 #: each, where piper-voices has one); a language without one here falls
-#: back to the TTS plugin in `tts.fallback_module`. English is Alan, the
-#: voice OpenVoiceOS speaks with by default (its public Piper servers) and
-#: Mycroft's own before it ("low" is its sample rate, 16 kHz; the
-#: download is ~63 MB like the others)
+#: back to the TTS plugin in `tts.fallback_module`. English is Joe, whose
+#: recordings are CC0. It was Alan, Mycroft's voice, but he is all rights
+#: reserved; `en_GB-alan-low` can still be chosen as the `voice`
 VOICES = {
-    "en-us": "en_GB-alan-low",
-    "en-gb": "en_GB-alan-low",
+    "en-us": "en_US-joe-medium",
+    "en-gb": "en_US-joe-medium",
     "da-dk": "da_DK-talesyntese-medium",
     "de-de": "de_DE-thorsten-medium",
     "es-es": "es_ES-davefx-medium",

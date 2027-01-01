@@ -43,8 +43,7 @@ OVOS where Python can wait for JavaScript.
 OVOS' language: English (US and GB), Danish, German, Spanish, French, Italian,
 Dutch, Portuguese (Portugal and Brazil), Catalan, Basque, Swedish and Norwegian
 Bokmål. English is
-`en_GB-alan-low`, Alan - the voice OpenVoiceOS speaks with by default, and
-Mycroft's before it.
+`en_US-joe-medium`, Joe. It was Alan, Mycroft's voice, who can still be chosen (see [The voices](#the-voices)).
 
 The chosen `voice` (and its `speaker`) speaks **its own language only**. A
 sentence in another language - a `speak` message with another `lang`, such as
@@ -115,7 +114,7 @@ has a licence of its own, in its model card. These are the ones used when you ha
 
 | Language | Voice | Licence |
 |---|---|---|
-| English | [Alan](https://huggingface.co/rhasspy/piper-voices/blob/main/en/en_GB/alan/low/MODEL_CARD) (Alan Pope, the voice of Mycroft) | **© 2022 Mycroft AI, all rights reserved. Not licensed for commercial use** |
+| English | [Joe](https://huggingface.co/rhasspy/piper-voices/blob/main/en/en_US/joe/medium/MODEL_CARD) | CC0 |
 | Danish | [talesyntese](https://huggingface.co/rhasspy/piper-voices/blob/main/da/da_DK/talesyntese/medium/MODEL_CARD) | CC0 |
 | German | [Thorsten](https://huggingface.co/rhasspy/piper-voices/blob/main/de/de_DE/thorsten/medium/MODEL_CARD) | CC0 |
 | Spanish | [davefx](https://huggingface.co/rhasspy/piper-voices/blob/main/es/es_ES/davefx/medium/MODEL_CARD) | CC0 |
@@ -129,5 +128,6 @@ has a licence of its own, in its model card. These are the ones used when you ha
 | Swedish | [nst](https://huggingface.co/rhasspy/piper-voices/blob/main/sv/sv_SE/nst/medium/MODEL_CARD) | CC0 |
 | Norwegian | [talesyntese](https://huggingface.co/rhasspy/piper-voices/blob/main/no/no_NO/talesyntese/medium/MODEL_CARD) | CC0 |
 
-**Alan is not for commercial use.** He is the default because he is OpenVoiceOS' voice, and was Mycroft's before that. If you build
-something you sell, choose another English voice, such as `en_GB-cori-medium` (CC BY 4.0) or `en_US-ljspeech-medium` (public domain).
+**Alan** (`en_GB-alan-low`, Alan Pope) was the English voice here until Joe, and Mycroft's before that. You can still choose him as the
+`voice`, but [his voice](https://huggingface.co/rhasspy/piper-voices/blob/main/en/en_GB/alan/low/MODEL_CARD) is © 2022 Mycroft AI,
+all rights reserved, and not licensed for commercial use.
